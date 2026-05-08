@@ -1,0 +1,16 @@
+.spacer {
+  flex: 1 1 auto;
+}
+
+.container {
+  height: calc(100vh - 64px);
+}
+
+.sidenav {
+  width: 240px;
+}
+
+.content {
+  padding: 24px;
+  background: #f4f7fb;
+}

@@ -1,0 +1,19 @@
+<mat-toolbar color="primary">
+  <span>Proyecto Base</span>
+  <span class="spacer"></span>
+  <button mat-button (click)="logout()">Salir</button>
+</mat-toolbar>
+
+<mat-sidenav-container class="container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <mat-nav-list>
+      <a mat-list-item routerLink="/tasks">Tareas</a>
+      <a mat-list-item routerLink="/users">Usuarios</a>
+      <a mat-list-item routerLink="/roles">Roles</a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="content">
+    <router-outlet></router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>
